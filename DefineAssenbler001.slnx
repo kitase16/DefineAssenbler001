@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DefineAssenbler001.vcxproj" Id="8bb133c1-9837-47ba-826b-490206e9d63c" />
+</Solution>
